@@ -16,7 +16,9 @@ IPR and APR messages for v3 and v4 are different for TONES, or PATCH they are th
 v4 accepts v3 IPR for compatibility reason
 
 difference between v3 and v4:
+
 F0 41 36 ... is v3
+
 F0 41 39 ... is v4
 
 
